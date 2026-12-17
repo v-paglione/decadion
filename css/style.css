@@ -74,7 +74,7 @@ h2.card-title.long { font-size: 24px; }
 
 /* Immagini: la proporzione arriva dal file, i width/height nel tag evitano salti di layout */
 .art { display: block; width: 100%; height: auto; margin: 0 auto 12px; }
-.art.narrow { width: 59%; }      /* verticali 230x328 e simili */
+.art.narrow { width: 59%; }
 .art.mid { width: 69%; }         /* 267x382 */
 .art.wide { width: 100%; }
 
