@@ -31,6 +31,19 @@
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
+@font-face {
+  font-family: "Sym Sun";
+  font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/noto-sans-symbols-2-sun.woff2") format("woff2");
+  unicode-range: U+2609;
+}
+@font-face {
+  font-family: "Sym Moon";
+  font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/noto-sans-symbols-moon.woff2") format("woff2");
+  unicode-range: U+263E;
+}
+
 :root {
   --black: #000000;
   --gold: #d2c4a3;
@@ -96,16 +109,19 @@ h2.card-title.long { font-size: 24px; }
   top: 10px;
   right: max(calc(var(--margin) - 8px), calc(50% - (var(--page) / 2) + var(--margin) - 8px));
   z-index: 30;
-  width: 52px;
-  height: 52px;
-  padding: 8px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
   background: none;
   border: 0;
   cursor: pointer;
   display: grid;
   place-items: center;
+  font-family: "Sym Sun", "Noto Sans Symbols 2", "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--gold);
 }
-.menu-btn img { width: 36px; height: 36px; object-fit: contain; display: block; }
 .menu-btn:focus-visible, .side a:focus-visible, .menu-close:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
 .scrim {
@@ -140,12 +156,14 @@ body.menu-open .scrim { opacity: 1; pointer-events: auto; }
 .side a[aria-current="page"] { background: var(--gold); color: var(--black); }
 .menu-close {
   align-self: flex-end;
-  width: 48px; height: 48px; padding: 8px;
+  width: 44px; height: 44px; padding: 0;
   background: none; border: 0; cursor: pointer;
   display: grid; place-items: center;
   margin-bottom: 12px;
+  font-family: "Sym Moon", "Noto Sans Symbols", "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif;
+  font-size: 28px; line-height: 1;
+  color: var(--gold);
 }
-.menu-close img { width: 30px; height: 34px; object-fit: contain; display: block; }
 
 @media (prefers-reduced-motion: reduce) {
   .side, .scrim { transition: none; }
